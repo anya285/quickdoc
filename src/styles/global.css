@@ -85,7 +85,7 @@ a:hover {
   margin-right: auto;
 }
 
-/* Header — flat, crisp, minimal */
+/* Header */
 .site-header {
   background: #ffffff;
   border-bottom: 1px solid var(--border);
@@ -217,7 +217,7 @@ a:hover {
   flex: 1;
 }
 
-/* Hero band — SaveFrom style: clean centered title + immediate tool */
+/* Hero section */
 .hero-band {
   position: relative;
   overflow: hidden;
@@ -288,7 +288,7 @@ a:hover {
   display: block;
 }
 
-/* Supported Formats Icon Grid (SaveFrom-style) */
+/* Supported formats grid */
 .formats-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -376,7 +376,7 @@ a:hover {
   color: var(--ink-secondary);
 }
 
-/* Signature SaveFrom-inspired action bar dropzone */
+/* Upload action bar */
 .action-bar-dropzone {
   max-width: 680px;
   margin: 0 auto;
@@ -459,7 +459,7 @@ a:hover {
   max-width: 680px;
 }
 
-/* Preset Tabs — clean underline / flat segmented strip */
+/* Preset tabs */
 .preset-tabs {
   display: flex;
   flex-wrap: wrap;
@@ -648,7 +648,7 @@ a:hover {
   text-align: center;
 }
 
-/* Supported Presets Table/Grid (SaveFrom "Supported Resources" pattern) */
+/* Presets grid */
 .presets-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -1179,7 +1179,7 @@ a:hover {
   resize: vertical;
 }
 
-/* Footer — clean, grounded SaveFrom-style link footer */
+/* Footer */
 .site-footer {
   background: var(--bg-muted);
   border-top: 1px solid var(--border);

@@ -264,7 +264,7 @@ export async function compressPdfToTarget(
     }
 
     if (minAttempt.byteLength > targetBytes) {
-      // Even lowest quality at this DPI is too large — move down to next scale tier
+      // Lowest quality at this DPI still exceeds target, try next lower scale
       continue;
     }
 
