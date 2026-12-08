@@ -1,0 +1,17 @@
+{
+  "name": "QuickDoc — Passport Photo Resizer & PDF Compressor",
+  "short_name": "QuickDoc",
+  "description": "Free, private, in-browser passport photo resizer and PDF compressor. No signup and no file uploads.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1a73e8",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
